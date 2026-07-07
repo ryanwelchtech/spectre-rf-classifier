@@ -4,6 +4,8 @@ An in-browser electronic-warfare demo: synthetic RF signals are generated as com
 
 **Live demo:** https://spectre-rf-classifier.vercel.app
 
+![SPECTRE demo](docs/demo.gif)
+
 > Synthetic, unclassified textbook signal models (RadioML-style) for portfolio demonstration only.
 
 ---
